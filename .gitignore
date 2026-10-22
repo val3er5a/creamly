@@ -1,0 +1,14 @@
+/node_modules/
+/client/node_modules/
+/server/node_modules/
+/tests/integration/node_modules/
+/client/dist/
+/.local/
+/server/uploads/
+/бдшка/
+/документация/
+/документация к проекту/
+**/.env
+**/.env.*
+!**/.env.example
+*.log

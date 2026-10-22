@@ -1,0 +1,17 @@
+{
+  "name": "@creamly/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=../.local/postgres-55432/server.env --env-file-if-exists=.env src/index.js",
+    "start": "node --env-file-if-exists=../.local/postgres-55432/server.env --env-file-if-exists=.env src/index.js --serve"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-pg-simple": "^10.0.0",
+    "express": "^5.1.0",
+    "express-session": "^1.18.0",
+    "multer": "^2.5.0",
+    "pg": "^8.16.0"
+  }
+}
